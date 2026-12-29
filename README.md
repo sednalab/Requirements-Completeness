@@ -3,7 +3,7 @@
 >
 > **Paper:** Dipeeka Luitel, Shabnam Hassani, Mehrdad Sabetzadeh. "Improving Requirements Completeness: Automated Assistance Through Large Language Models". Requirements Engineering (REJ) 29(1): 73–95, 2024.
 >
-> **Earlier version:** this package replaces the [data](https://doi.org/10.6084/m9.figshare.22041341) of the REFSQ 2023 paper "Using Language Models for Enhancing the Completeness of Natural-Language Requirements".
+> **Paper (earlier version):** Dipeeka Luitel, Shabnam Hassani, Mehrdad Sabetzadeh. "Using Language Models for Enhancing the Completeness of Natural-Language Requirements". International Working Conference on Requirements Engineering: Foundation for Software Quality (REFSQ 2023): 87–104. This package replaces the earlier [data](https://doi.org/10.6084/m9.figshare.22041341) of that paper.
 
 # Introduction
 This repository contains the implementation and evaluation artifacts for the RE Journal article titled "Improving Requirements Completeness: Automated Assistance through Large Language Models", authored by Dipeeka Luitel, Shabnam Hassani and Mehrdad Sabetzadeh.
