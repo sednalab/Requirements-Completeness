@@ -1,5 +1,5 @@
 > [!NOTE]
-> **Origin:** copied from the authors' [figshare record](https://doi.org/10.6084/m9.figshare.24759507.v1) (`REJ.zip`, version 1, published December 6, 2023), downloaded on December 28, 2026, at 20:02:34 EST (01:02:34 UTC on December 29). Only system files such as `.DS_Store` were left out.
+> **Origin:** copied from the paper's [figshare record](https://doi.org/10.6084/m9.figshare.24759507.v1) on December 28, 2026.
 >
 > **Paper:** Dipeeka Luitel, Shabnam Hassani, Mehrdad Sabetzadeh. "Improving Requirements Completeness: Automated Assistance Through Large Language Models". Requirements Engineering (REJ) 29(1): 73–95, 2024.
 >
